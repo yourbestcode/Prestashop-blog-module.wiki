@@ -79,3 +79,5 @@
 * Socials configuration
 * Sidebar configuration
 * Home page configuration
+
+Download this module at: https://addons.prestashop.com/en/blog-forum-new/25908-blog.html
