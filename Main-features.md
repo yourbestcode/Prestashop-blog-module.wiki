@@ -1,4 +1,4 @@
-<a href="https://addons.prestashop.com/en/blog-forum-new/25908-blog.html">**Blog - #1 Prestashop blog module**</a> is equipped with all essential features needed for a Prestashop blog included in one installation package. Blog has top-notch features made to fulfill all your e-commerce needs with no additional add-ons required.
+**Blog - #1 <a href="https://addons.prestashop.com/en/blog-forum-new/25908-blog.html">Prestashop blog module</a>** is equipped with all essential features needed for a Prestashop blog included in one installation package. Blog has top-notch features made to fulfill all your e-commerce needs with no additional add-ons required.
 
 <a href="https://addons.prestashop.com/en/blog-forum-new/25908-blog.html">**_Click here to download_**</a>
 
