@@ -1,6 +1,6 @@
 **Blog - #1 <a href="https://addons.prestashop.com/en/blog-forum-new/25908-blog.html">Prestashop blog module</a>** is equipped with all essential features needed for a Prestashop blog included in one installation package. Blog has top-notch features made to fulfill all your e-commerce needs with no additional add-ons required.
 
-Download: <a href="https://addons.prestashop.com/en/blog-forum-new/25908-blog.html">**_Click here to download_**</a><br/>
+Download: https://addons.prestashop.com/en/blog-forum-new/25908-blog.html<br/>
 Live demo: https://etssoft.net/preview/module/ps17/module3/landing/landing.html 
 
 **1. General features**
@@ -82,5 +82,3 @@ Live demo: https://etssoft.net/preview/module/ps17/module3/landing/landing.html
 * Socials configuration
 * Sidebar configuration
 * Home page configuration
-
-Download this module at: https://addons.prestashop.com/en/blog-forum-new/25908-blog.html
